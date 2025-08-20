@@ -1,1 +1,1 @@
-Detalhamento
+# Outubro 2025
