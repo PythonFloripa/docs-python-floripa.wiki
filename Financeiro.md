@@ -1,1 +1,0 @@
-Página para detalhamento do financeiro mensal.
